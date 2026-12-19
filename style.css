@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101820;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.game {
+    width: 360px;
+    height: 600px;
+    background: linear-gradient(#56c9e8, #b4e6a0 45%, #555);
+    position: relative;
+    overflow: hidden;
+    border: 5px solid white;
+    border-radius: 15px;
+}
+
+.score, .coins {
+    position: absolute;
+    top: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 10;
+    text-shadow: 2px 2px 4px black;
+}
+
+.score { left: 15px; }
+.coins { right: 15px; }
+
+.road {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #444;
+    clip-path: polygon(35% 0, 65% 0, 100% 100%, 0 100%);
+}
+
+.lane-line {
+    position: absolute;
+    width: 4px;
+    height: 100%;
+    background: repeating-linear-gradient(
+        to bottom,
+        white 0px,
+        white 30px,
+        transparent 30px,
+        transparent 60px
+    );
+    left: 50%;
+}
+
+.lane-line:nth-child(2) {
+    left: 35%;
+}
+
+.player {
+    position: absolute;
+    bottom: 65px;
+    left: 155px;
+    font-size: 45px;
+    z-index: 5;
+    transition: left 0.15s;
+}
+
+.object {
+    position: absolute;
+    font-size: 38px;
+    z-index: 4;
+}
+
+.obstacle {
+    font-size: 45px;
+}
+
+.screen {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    z-index: 20;
+    text-align: center;
+}
+
+.screen h1 {
+    color: #ffdd00;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #ffcc00;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.controls button {
+    padding: 12px;
+    font-size: 22px;
+}
