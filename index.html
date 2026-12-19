@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subway Runner Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+    <div class="score">Score: <span id="score">0</span></div>
+    <div class="coins">🪙 <span id="coins">0</span></div>
+
+    <div class="road">
+        <div class="lane-line"></div>
+        <div class="lane-line"></div>
+    </div>
+
+    <div id="player" class="player">🏃</div>
+
+    <div id="objects"></div>
+
+    <div id="startScreen" class="screen">
+        <h1>SUBWAY RUNNER</h1>
+        <p>Run and collect coins!</p>
+        <button onclick="startGame()">START GAME</button>
+    </div>
+
+    <div id="gameOver" class="screen hidden">
+        <h1>GAME OVER</h1>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <button onclick="startGame()">PLAY AGAIN</button>
+    </div>
+</div>
+
+<div class="controls">
+    <button onclick="moveLeft()">⬅️</button>
+    <button onclick="jump()">⬆️</button>
+    <button onclick="slide()">⬇️</button>
+    <button onclick="moveRight()">➡️</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
